@@ -1,0 +1,144 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    input,
+    label {
+        display: block;
+        border: none;
+        margin: 5px 0 5px 0;
+    }
+}
+
+.grid {
+    display: grid;
+    width: 100%;
+    min-height: 100vh;
+    grid-template-columns: 600px 1fr;
+}
+
+
+
+.right-content {
+    .info-title {
+        padding: 60px 0 0;
+        width: 100%;
+        background-color: #fafafa;
+
+        .info-text {
+            padding: 60px;
+            margin-top: 10px;
+        }
+    }
+
+    .form-content {
+        padding: 0 60px 0;
+
+        .content-title {
+            font-size: 1.5rem;
+        }
+
+        .form-input {
+            display: grid;
+            grid-template-columns: 50% 2fr;
+
+            input {
+                width: 250px;
+                display: flex;
+                text-align: start;
+                box-sizing: border-box;
+                position: relative;
+                border: 1px solid #d4d4d4;
+                border-radius: 6px;
+                overflow: hidden;
+                background: transparent;
+                padding: 8px;
+                cursor: text;
+            }
+
+            .user-input {
+                font-weight: bold;
+                color: #575757;
+                margin: 10px 0 40px;
+            }
+
+            input:user-invalid {
+                border-color: #bd0505;
+                box-shadow: 0 0 1px 1px #bd0505;
+            }
+
+            input:focus {
+                outline: none;
+                border-color: #2d5adb;
+                box-shadow: 0 0 3px 1px #2d5adb;
+            }
+        }
+    }
+
+    .break-line {
+        padding: 20px 0 0;
+        box-shadow: 0 10px 5px -6px #c9c9c9;
+        margin: 0 -60px;
+    }
+
+
+    .create-account {
+        margin-top: 40px;
+
+        button {
+            padding: 14px 30px;
+            border: none;
+            border-radius: 12px;
+            background-color: #408060;
+            color: white;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #33644b;
+        }
+
+        p {
+            font-size: 1.2rem;
+        }
+
+        a {
+            font-size: 1.2rem;
+            text-decoration: none;
+            font-weight: bolder;
+            color: #408060;
+        }
+    }
+}
+
+.left-content {
+    position: relative;
+    width: 100%;
+
+    .card-image {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+    }
+
+    .card-body {
+        position: absolute;
+        width: 100%;
+        height: 120px;
+        background: black;
+        opacity: 0.8;
+        top: 40%;
+        color: white;
+        font-size: 2.8rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
